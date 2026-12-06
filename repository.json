@@ -1,11 +1,9 @@
 {
   "name": "Kakake Plugin Repository",
   "id": "com.kakake.official-plugin-repository",
-  "description": "Public plugin catalog and distribution source for Kakake.",
+  "description": "Public plugin catalog and distribution source for Kakake. This repository stores and distributes plugins only; it does not distribute the Kakake application.",
   "repositoryProtocolVersion": 1,
-  "pluginApiVersions": [
-    "1"
-  ],
+  "pluginApiVersions": ["1"],
   "catalog": {
     "url": "https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/index/plugins.json",
     "format": "kakake-plugin-index",

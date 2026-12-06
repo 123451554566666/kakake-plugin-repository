@@ -1,40 +1,15 @@
 {
-  "schemaVersion": 1,
   "id": "sssx-plugin-group-guardian",
-  "name": "群卫士｜入群密码审核、入群算术验证与积分签到",
+  "name": "群卫士",
   "version": "1.1.6",
-  "description": "入群申请密码审核、新成员入群后算术验证、答错自动移出、每日签到积分、管理员积分兑换（OneBot/QQ官方双协议）。",
-  "author": {
-    "name": "Kakake"
-  },
-  "license": "Proprietary",
-  "category": "communication",
-  "tags": [
-    "群管理",
-    "入群审核",
-    "OneBot",
-    "QQ官方",
-    "双生"
-  ],
-  "platforms": [
-    "windows",
-    "android",
-    "backend"
-  ],
-  "apiVersion": "1",
-  "kakake": {
-    "minVersion": "0.6.11",
-    "maxVersion": null
-  },
+  "description": "入群申请密码审核、入群后算术验证、每日签到积分与管理员积分兑换；支持 OneBot 11 和 QQ 官方双协议。",
+  "author": "Custom",
+  "category": "group-management",
   "entry": "index.mjs",
-  "permissions": [
-    "message.send",
-    "group.request.approve",
-    "group.member.kick",
-    "group.admin.manage",
-    "storage.write"
-  ],
-  "homepage": "https://github.com/123451554566666/kakake-plugin-repository",
+  "pluginApiVersion": "1",
+  "platforms": ["onebot11", "qq_official"],
+  "protocols": ["onebot11", "qq_official"],
+  "permissions": ["group.message.read", "group.message.send", "group.member.remove", "group.join_request.review"],
   "repository": "https://github.com/123451554566666/kakake-plugin-repository",
-  "changelog": "v1.1.6：设置入群密码为“普罗才不会兽化人类”；修复空密码列表安全绕过，开启密码审核但未配置密码时拒绝所有申请；普通审批默认改为人工审核。"
+  "license": "UNLICENSED"
 }
