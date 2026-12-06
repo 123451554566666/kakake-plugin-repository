@@ -1,0 +1,15 @@
+{
+  "name": "kakake-plugin-repository",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public Kakake plugin catalog and release automation",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "index": "node scripts/generate-index.mjs",
+    "check": "npm run validate && npm run index"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

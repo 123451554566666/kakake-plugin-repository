@@ -1,0 +1,13 @@
+{
+  "name": "Kakake Plugin Repository",
+  "id": "com.kakake.official-plugin-repository",
+  "description": "Public plugin catalog and distribution source for Kakake.",
+  "repositoryProtocolVersion": 1,
+  "pluginApiVersions": ["1"],
+  "catalog": {
+    "url": "https://raw.githubusercontent.com/OWNER/REPOSITORY/main/index/plugins.json",
+    "format": "kakake-plugin-index",
+    "version": 1
+  },
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

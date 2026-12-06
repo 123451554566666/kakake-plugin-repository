@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "com.kakake.example.hello",
+  "name": "Hello Example",
+  "version": "1.0.0",
+  "description": "用于验证 Kakake 插件仓库结构的最小示例插件。",
+  "author": {
+    "name": "Kakake Community"
+  },
+  "license": "MIT",
+  "category": "development",
+  "tags": ["example", "template"],
+  "platforms": ["windows", "android", "backend"],
+  "apiVersion": "1",
+  "kakake": {
+    "minVersion": "0.1.0",
+    "maxVersion": null
+  },
+  "entry": "src/index.js",
+  "permissions": [],
+  "homepage": "https://github.com/OWNER/REPOSITORY",
+  "repository": "https://github.com/OWNER/REPOSITORY",
+  "changelog": "Initial example plugin release."
+}

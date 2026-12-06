@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "repository": "com.kakake.official-plugin-repository",
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "plugins": [
+    {
+      "id": "com.kakake.example.hello",
+      "name": "Hello Example",
+      "version": "1.0.0",
+      "description": "用于验证插件目录与发布流程的示例插件。",
+      "category": "development",
+      "manifestUrl": "https://raw.githubusercontent.com/OWNER/REPOSITORY/main/plugins/example-hello/manifest.json",
+      "readmeUrl": "https://raw.githubusercontent.com/OWNER/REPOSITORY/main/plugins/example-hello/README.md",
+      "downloadUrl": null,
+      "sha256": null,
+      "releaseTag": null,
+      "updatedAt": null,
+      "status": "source-only"
+    }
+  ]
+}

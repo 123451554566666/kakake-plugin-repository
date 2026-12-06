@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "categories": [
+    { "id": "development", "name": "开发工具", "description": "开发、代码和仓库相关插件" },
+    { "id": "automation", "name": "自动化", "description": "自动化流程与任务插件" },
+    { "id": "media", "name": "媒体工具", "description": "媒体处理与内容工具" },
+    { "id": "system", "name": "系统工具", "description": "系统管理与效率工具" },
+    { "id": "communication", "name": "通信与机器人", "description": "消息、机器人和通信集成" },
+    { "id": "other", "name": "其他", "description": "其他类型插件" }
+  ]
+}

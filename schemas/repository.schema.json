@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kakake Plugin Repository Metadata",
+  "type": "object",
+  "required": ["name", "id", "repositoryProtocolVersion", "pluginApiVersions", "catalog"],
+  "properties": {
+    "name": { "type": "string" },
+    "id": { "type": "string" },
+    "description": { "type": "string" },
+    "repositoryProtocolVersion": { "const": 1 },
+    "pluginApiVersions": { "type": "array", "items": { "type": "string" } },
+    "catalog": {
+      "type": "object",
+      "required": ["url", "format", "version"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "format": { "const": "kakake-plugin-index" },
+        "version": { "const": 1 }
+      }
+    },
+    "updatedAt": { "type": "string", "format": "date-time" }
+  }
+}
