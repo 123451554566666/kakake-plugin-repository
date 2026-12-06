@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "com.kakake.official-plugin-repository",
-  "generatedAt": "2026-12-06T14:19:54.829Z",
+  "generatedAt": "2026-12-06T14:33:16.891Z",
   "plugins": [
     {
       "id": "com.kakake.example.hello",
@@ -72,11 +72,11 @@
       "changelog": "v1.1.6：设置入群密码为“普罗才不会兽化人类”；修复空密码列表安全绕过，开启密码审核但未配置密码时拒绝所有申请；普通审批默认改为人工审核。",
       "manifestUrl": "https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/plugins/sssx-plugin-group-guardian/manifest.json",
       "readmeUrl": "https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/plugins/sssx-plugin-group-guardian/README.md",
-      "downloadUrl": null,
-      "sha256": null,
-      "releaseTag": null,
-      "updatedAt": null,
-      "status": "source-only"
+      "downloadUrl": "https://github.com/123451554566666/kakake-plugin-repository/releases/download/plugin%2Fsssx-plugin-group-guardian%2Fv1.1.6/sssx-plugin-group-guardian-1.1.6.zip",
+      "sha256": "ad76f0198c4b082e19fc44dbb1fd21fcd4c4dcba6ecfc0e774fb74c89b9e853e",
+      "releaseTag": "plugin/sssx-plugin-group-guardian/v1.1.6",
+      "updatedAt": "2026-12-06T14:33:16.540Z",
+      "status": "published"
     }
   ]
 }
