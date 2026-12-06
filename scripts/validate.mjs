@@ -50,6 +50,20 @@ if (!fs.existsSync(pluginRoot)) {
     if (!Array.isArray(m.permissions)) fail(where, "permissions must be an array");
     if (!fs.existsSync(path.join(dir, "README.md"))) fail(where, "README.md is required");
 
+    // 若插件带有 Kakake 运行时清单，必须与商店 ID/版本一致，避免商店更新错装到另一个插件目录。
+    const packagePath = path.join(dir, "package.json");
+    if (fs.existsSync(packagePath)) {
+      const pkg = readJson(packagePath);
+      if (pkg && pkg.name !== m.id) fail(packagePath, "package.json.name must equal manifest id");
+      if (pkg && pkg.version !== m.version) fail(packagePath, "package.json.version must equal manifest version");
+    }
+    const pluginPath = path.join(dir, "plugin.json");
+    if (fs.existsSync(pluginPath)) {
+      const runtime = readJson(pluginPath);
+      if (runtime && runtime.name !== m.id) fail(pluginPath, "plugin.json.name must equal manifest id");
+      if (runtime && runtime.version !== m.version) fail(pluginPath, "plugin.json.version must equal manifest version");
+    }
+
     for (const file of walk(dir)) {
       const rel = path.relative(dir, file).replaceAll("\\", "/");
       if (/(^|\/)\.env($|\.)|(^|\/)(id_rsa|credentials\.json|auth-key\.json)$/i.test(rel)) {

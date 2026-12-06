@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const owner = process.env.GITHUB_REPOSITORY?.split("/")[0] || "OWNER";
-const repo = process.env.GITHUB_REPOSITORY?.split("/")[1] || "REPOSITORY";
+const owner = process.env.GITHUB_REPOSITORY?.split("/")[0] || "123451554566666";
+const repo = process.env.GITHUB_REPOSITORY?.split("/")[1] || "kakake-plugin-repository";
 const branch = process.env.DEFAULT_BRANCH || "main";
 const base = `https://raw.githubusercontent.com/${owner}/${repo}/${branch}`;
 const pluginRoot = path.resolve("plugins");
@@ -27,12 +27,16 @@ for (const dirent of fs.readdirSync(pluginRoot, { withFileTypes: true })) {
     name: m.name,
     version: m.version,
     description: m.description,
+    author: m.author?.name || "Kakake Community",
     category: m.category,
     tags: m.tags || [],
     platforms: m.platforms,
     apiVersion: m.apiVersion,
     kakake: m.kakake,
     permissions: m.permissions,
+    homepage: m.homepage || null,
+    repositoryUrl: m.repository || m.homepage || null,
+    changelog: m.changelog || "",
     manifestUrl: `${base}/plugins/${dirent.name}/manifest.json`,
     readmeUrl: `${base}/plugins/${dirent.name}/README.md`,
     downloadUrl: release?.version === m.version ? release.downloadUrl : null,

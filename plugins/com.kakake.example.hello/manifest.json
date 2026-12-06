@@ -9,8 +9,15 @@
   },
   "license": "MIT",
   "category": "development",
-  "tags": ["example", "template"],
-  "platforms": ["windows", "android", "backend"],
+  "tags": [
+    "example",
+    "template"
+  ],
+  "platforms": [
+    "windows",
+    "android",
+    "backend"
+  ],
   "apiVersion": "1",
   "kakake": {
     "minVersion": "0.1.0",
@@ -18,7 +25,7 @@
   },
   "entry": "src/index.js",
   "permissions": [],
-  "homepage": "https://github.com/OWNER/REPOSITORY",
-  "repository": "https://github.com/OWNER/REPOSITORY",
+  "homepage": "https://github.com/123451554566666/kakake-plugin-repository",
+  "repository": "https://github.com/123451554566666/kakake-plugin-repository",
   "changelog": "Initial example plugin release."
 }

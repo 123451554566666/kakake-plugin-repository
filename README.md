@@ -22,8 +22,8 @@ This repository is a plugin distribution service, not the Kakake application sou
 Raw index URL:
 
 ```text
-https://raw.githubusercontent.com/<OWNER>/<REPOSITORY>/main/repository.json
-https://raw.githubusercontent.com/<OWNER>/<REPOSITORY>/main/index/plugins.json
+https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/repository.json
+https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/index/plugins.json
 ```
 
 ## Publish a plugin

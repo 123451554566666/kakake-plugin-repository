@@ -44,6 +44,16 @@ jobs:
           if (!fs.existsSync(p)) throw new Error(`Missing ${p}`);
           const m = JSON.parse(fs.readFileSync(p, 'utf8'));
           if (m.id !== id || m.version !== version) throw new Error('Input ID/version must exactly match manifest.json');
+          const pkgPath = `plugins/${id}/package.json`;
+          if (fs.existsSync(pkgPath)) {
+            const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
+            if (pkg.name !== id || pkg.version !== version) throw new Error('package.json name/version must match manifest');
+          }
+          const runtimePath = `plugins/${id}/plugin.json`;
+          if (fs.existsSync(runtimePath)) {
+            const runtime = JSON.parse(fs.readFileSync(runtimePath, 'utf8'));
+            if (runtime.name !== id || runtime.version !== version) throw new Error('plugin.json name/version must match manifest');
+          }
           fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\nversion=${version}\ntag=plugin/${id}/v${version}\nasset=${id}-${version}.zip\n`);
           NODE
       - name: Reject existing release tag

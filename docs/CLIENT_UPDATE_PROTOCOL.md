@@ -4,12 +4,10 @@ Protocol version: `1`
 
 ## Endpoints
 
-Replace `OWNER/REPOSITORY` with the actual public GitHub repository coordinates.
-
 - Repository metadata:
-  `https://raw.githubusercontent.com/OWNER/REPOSITORY/main/repository.json`
+  `https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/repository.json`
 - Plugin catalog:
-  `https://raw.githubusercontent.com/OWNER/REPOSITORY/main/index/plugins.json`
+  `https://raw.githubusercontent.com/123451554566666/kakake-plugin-repository/main/index/plugins.json`
 - Plugin manifest:
   `manifestUrl` from the catalog
 - Download:
